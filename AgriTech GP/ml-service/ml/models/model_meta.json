@@ -1,0 +1,92 @@
+{
+  "feature_order": [
+    "nitrogen_gkg",
+    "phosphorus_ppm",
+    "potassium_ppm",
+    "ph",
+    "soil_moisture_m3m3",
+    "temp_c",
+    "rh_pct",
+    "rain_mm"
+  ],
+  "target": "crop",
+  "classes": [
+    "barley",
+    "corn",
+    "sorghum",
+    "tomato",
+    "wheat"
+  ],
+  "ideals": {
+    "wheat": [
+      1.2,
+      22.0,
+      220.0,
+      6.6,
+      0.12,
+      21.0,
+      55.0,
+      2.0
+    ],
+    "barley": [
+      1.0,
+      20.0,
+      200.0,
+      6.5,
+      0.1,
+      19.0,
+      50.0,
+      1.5
+    ],
+    "corn": [
+      1.6,
+      28.0,
+      260.0,
+      6.4,
+      0.16,
+      27.0,
+      65.0,
+      4.0
+    ],
+    "tomato": [
+      1.4,
+      35.0,
+      240.0,
+      6.3,
+      0.18,
+      24.0,
+      60.0,
+      3.0
+    ],
+    "sorghum": [
+      1.0,
+      18.0,
+      190.0,
+      6.7,
+      0.09,
+      28.0,
+      45.0,
+      1.2
+    ]
+  },
+  "selected_model": {
+    "file_loaded_by_server": "svm_run1_probability.joblib",
+    "algorithm": "SVM",
+    "kernel": "rbf",
+    "C": 1,
+    "gamma": 0.01,
+    "probability": true,
+    "saved_with_scikit_learn": "1.6.1"
+  },
+  "reference_model_without_probability": {
+    "file": "svm_run1.joblib",
+    "C": 1,
+    "gamma": 0.01,
+    "probability": false,
+    "saved_with_scikit_learn": "1.8.0"
+  },
+  "note": "Chapter 4 reports the accuracy in Section 4.2: 66.25% \u00b1 3.61%. This file does not store a second accuracy. A holdout score is not proof of accuracy on Saudi farms.",
+  "training_rows": 1600,
+  "holdout_rows": 400,
+  "training_source": "crops_training.csv"
+}

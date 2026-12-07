@@ -1,0 +1,27 @@
+name: agritech
+description: AgriTech Flutter client. Talks to the Node.js API.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^7.0.2
+  geolocator: ^13.0.2
+  google_fonts: ^6.2.1
+  http: ^1.2.2
+  latlong2: ^0.9.1
+  shared_preferences: ^2.3.2
+  web: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
