@@ -54,18 +54,22 @@ flowchart LR
   Py --> Weather["Open-Meteo"]
   Py --> Model["SVM pipeline"]
   Node -->|"GET /place"| Nominatim["Nominatim"]
+
+
+
 College of Computers and Information Technology, Taif University. Supervised by Dr. Mubarakah Alotaibi.
 
-**Team leader:** Layla Marwan Kamal
+Team leader: Layla Marwan Kamal
 
-**Team members:**
+Team members:
 
-- Dhai Abdullah Alotaibi
-- Rema Gassan Alzhrani
-- Manar Saeed Almalki
-- Tayoof Motab Al Aklabi
-- Hejran Ahmed Rajhi
-- Yasmine Hassan Alshehri
-- Atha Saleh Awadallah Alotaibi
-- Wed Ayman Alsulaimani
-- Mrym Abdullah Alghamdi
+Dhai Abdullah Alotaibi
+Rema Gassan Alzhrani
+Manar Saeed Almalki
+Tayoof Motab Al Aklabi
+Hejran Ahmed Rajhi
+Yasmine Hassan Alshehri
+Atha Saleh Awadallah Alotaibi
+Wed Ayman Alsulaimani
+Mrym Abdullah Alghamdi
+
